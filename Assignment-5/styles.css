@@ -1,0 +1,141 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    background:#f1f1f1;
+    color:#333;
+}
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+.top{
+    background:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1400&auto=format&fit=crop') center/cover no-repeat;
+    height:420px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff;
+}
+.top h1{
+    font-size:42px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+.top button{
+    margin-top:20px;
+    padding:12px 28px;
+    background:#f59e0b;
+    border:none;
+    color:#fff;
+    font-weight:bold;
+    border-radius:4px;
+    cursor:pointer;
+}
+.section{
+    padding:60px 0;
+}
+.outdoor{
+    display:flex;
+    gap:40px;
+    align-items:center;
+}
+.outdoor .text{
+    flex:1;
+}
+.outdoor .text h2{
+    color:#0b3a6f;
+    font-size:34px;
+    margin-bottom:20px;
+}
+.outdoor .text p{
+    line-height:1.6;
+    color:#666;
+}
+.outdoor .image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+.outdoor .image img{
+    width:100%;
+    max-width:420px;
+    border-radius:4px;
+}
+.types-title{
+    color:#0b3a6f;
+    font-size:40px;
+    margin-bottom:30px;
+}
+.types{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.card{
+    width:calc(25% - 15px);
+    background:#e5e7eb;
+    padding:25px;
+    text-align:center;
+    border-radius:6px;
+}
+.card img{
+    width:120px;
+    height:90px;
+    object-fit:contain;
+    margin-bottom:10px;
+}
+.card p{
+    color:#f97316;
+    font-weight:bold;
+}
+.choose{
+    text-align:center;
+}
+.choose h2{
+    color:#0b3a6f;
+    font-size:32px;
+    margin-bottom:20px;
+}
+.tabs{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+.tabs span{
+    cursor:pointer;
+    padding-bottom:6px;
+}
+.tabs span.active{
+    border-bottom:3px solid orange;
+    color:#0b3a6f;
+    font-weight:bold;
+}
+@media screen and (max-width:900px){
+    .outdoor{
+        flex-direction:column;
+    }
+    .card{
+        width:calc(50% - 10px);
+    }
+}
+@media screen and (max-width:600px){
+    body{
+        padding:15px;
+    }
+    .hero h1{
+        font-size:28px;
+    }
+    .card{
+        width:100%;
+    }
+    .tabs{
+        flex-direction:column;
+        gap:12px;
+    }
+}
